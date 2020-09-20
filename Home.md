@@ -2,5 +2,6 @@
 > :bulb: This wiki will record my progress, documentation, and notes on the projects I complete as part of this class.
 
 
-## Projects
+## Project Documentation
 [[Project 1]]
+[[Project 2]]
