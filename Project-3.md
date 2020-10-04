@@ -72,3 +72,8 @@ Before I could move on to the WordPress installation page, I had to update an SE
 WordPress was unable to automatically save the generated configuration files, so each time one was made I saved it to a file on xubuntu-lan, and used SCP to copy it from the workstation to the relevant webserver. This file was placed into the `/var/www/html/` folder, and the config for both servers can be viewed in the project folder in github for Project 3. The first time this process completed, I clicked the install button at the end of the process, was notified WordPress had been installed, and created a user and password for the blog. The second time this was completed I was notified that WordPress was already installed. This is as desired, as both servers are running the same WordPress site.
 
 With that step completed, the project is complete! No other alterations had to be made to the load balancers or web servers. 
+
+# Discussion
+This was one of the hardest labs that I've had to complete as part of any class so far. Part of that was that I started the project late, and did not effectively utilize the time given to complete it. Another part, was in the difficulty of accomplishing some of these steps. Getting the MariaDB replication to work as intended required me to try multiple source's guides. Eventually, I found one that worked, and was able to get a mostly stable system. I also spent a significant amount of time troubleshooting the wordpress installation step, as no guide suggests to check your SELinux issues if you are having problems connecting to your SQL database. 
+
+Overall, I am proud of the results! Though I did not utilize all of the available devices for my database, it is still redundant and effective. 
