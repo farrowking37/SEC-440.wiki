@@ -67,3 +67,8 @@ Under step 3, user attribute mapping, I mapped the username to the username fiel
 
 With these steps completed I now had functioning SSO for my wordpress site.
 
+# Discussion
+Overall, this lab was one of the easier labs that I have completed as part of this class. Part of it was due to the ease of use of the new portions. Amazon AWS is configured to provide easy to use and access virtual machines for general computing use. WordPress has extensive plugin options that were more than capable of providing easy inbuilt SSO. I also hit only one significant snag in this process. I originally attempted to use Google's SSO option for my page, but unfortunately it was incompatible with my default wordpress configuration. This is because google authentication does not allow for bare ip address in it's redirect URLs, something wordpress was configured to do by default. I could not find how to change this setting, so I instead tried another approach. 
+
+Overall I'm very happy with the results!
+
