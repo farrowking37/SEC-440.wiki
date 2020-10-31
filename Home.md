@@ -11,6 +11,8 @@
 
 [[Project 4]]
 
+[[AWS CloudHSM]]
+
 ## Research Documentation
 
 [[Hardware Security Modules and other Private Key Protection Techniques]]
