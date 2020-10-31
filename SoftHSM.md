@@ -32,7 +32,7 @@ I wrote a simple program that opened a session with the virtual interface, conne
 
 
 # Reflection
-Overall, SoftHSM is a fairly easy to install and use piece of soft
+Overall, SoftHSM is a fairly easy to install and use piece of software. However, it does have a few interesting characteristics that I find can make it tricky to work with. Firstly, there is no obvious way to keep track of the keys that you have created on each soft token. Whether this is because I do not have full knowledge of how to interact with PKCS#11 interfaces, or it is a quirk of SoftHSM is hard for me to diagnose. In addition, it requires a few prerequisites that go unstated in it's documentation. Only by finding other installation guides was I able to successfully install the utility.
 
 
 # References
