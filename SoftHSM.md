@@ -15,5 +15,7 @@ This was fixed by simply installing a C compiler. GCC is included by default as 
 
 # References
 https://medium.com/faun/hsm-hardware-security-module-vs-softhsm-d9e303683d9e
+
 https://medium.com/faun/install-and-configure-softhsm-with-ubuntu-2375f32bb20a
+
 https://www.howtoforge.com/tutorial/how-to-install-and-use-softhsm-on-ubuntu-1604-lts/
