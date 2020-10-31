@@ -11,7 +11,7 @@
 
 [[Project 4]]
 
-[[AWS CloudHSM]]
+[[SoftHSM]]
 
 ## Research Documentation
 
