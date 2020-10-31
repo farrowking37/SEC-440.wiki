@@ -11,5 +11,9 @@
 
 [[Project 4]]
 
+## Research Documentation
+
+[[Hardware Security Modules and other Private Key Protection Techniques]]
+
 ## Reflections
 [[Availability and Redundancy Reflection]]
