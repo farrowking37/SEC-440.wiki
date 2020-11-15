@@ -13,6 +13,8 @@
 
 [[SoftHSM]]
 
+[[LDAP Security Lab]]
+
 ## Research Documentation
 
 [[Hardware Security Modules and other Private Key Protection Techniques]]
